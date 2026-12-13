@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - KING OF TOY STORE</title>
+    <link rel="stylesheet" href="LE.CSS">
+    <link rel="stylesheet" href="auth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-bar">FREE SHIPPING ON ORDERS OVER $50</div>
+
+    <header>
+        <a href="LEGO.HTML" class="logo-link">
+            <img src="king.jpg" alt="King Of Toy Logo">
+        </a>
+        <nav>
+            <a href="LEGO.HTML">TRANG CHỦ</a>
+            <a href="giohang.html">GIỎ HÀNG</a>
+        </nav>
+        <div class="header-right">
+            <div class="auth-links">
+                <a href="dnhap.html">Đăng nhập</a>
+                <span>|</span>
+                <a href="dki.html">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <h2>ĐĂNG NHẬP</h2>
+            <p class="auth-subtitle">Chào mừng bạn quay trở lại KING OF TOY STORE</p>
+
+            <form id="loginForm">
+                <div class="auth-field">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="Nhập email của bạn..." required>
+                </div>
+
+                <div class="auth-field">
+                    <label for="loginPassword">Mật khẩu</label>
+                    <input type="password" id="loginPassword" placeholder="Nhập mật khẩu..." required>
+                </div>
+
+                <button type="submit" class="auth-submit-btn">ĐĂNG NHẬP</button>
+                <div id="authNotice" class="auth-notice"></div>
+            </form>
+
+            <div class="auth-switch">
+                Chưa có tài khoản? <a href="dki.html">Đăng ký ngay</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>BUILD YOUR WORLD. PLAY YOUR WAY.</p>
+        <p>© 2026 KING OF TOY STORE</p>
+    </footer>
+
+    <script src="auth.js"></script>
+</body>
+</html>

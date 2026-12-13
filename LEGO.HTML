@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KING OF TOY STORE</title>
+    <link rel="stylesheet" href="LE.CSS">
+    <link rel="stylesheet" href="cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        FREE SHIPPING ON ORDERS OVER $50
+    </div>
+
+    <header>
+        <a href="LEGO_2.HTML" class="logo-link">
+            <img src="king.png" alt="King Of Toy Logo">
+        </a>
+
+        <nav>
+            <a href="#">SHOP</a>
+            <a href="#">DISCOVER</a>
+            <a href="#">HELP</a>
+            <a href="#">NEW ARRIVALS</a>
+        </nav>
+
+        <div class="header-right">
+            <div class="header-icons">
+                <span>⌕</span>
+                <span>♡</span>
+                <span>♧</span>
+            </div>
+            <button type="button" id="openCartBtn" class="cart-toggle-btn">
+                🛒 Giỏ hàng (<span id="cartCount">0</span>)
+            </button>
+            <div class="auth-links">
+                <a href="dnhap.html">Đăng nhập</a>
+                <span>|</span>
+                <a href="dki.html">Đăng ký</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">LEGO COLLECTION 2026</p>
+            <h1>BUILD YOUR<br>OWN WORLD</h1>
+            <p>Discover amazing LEGO sets and bring your imagination to life.</p>
+            <button>SHOP NOW →</button>
+        </div>
+
+        <div class="hero-image image-gallery-horizontal">
+            <img src="la.png" alt="Toy Collection Horizontal Gallery">
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>SHOP BY CATEGORY</h2>
+
+        <div class="category-list">
+            <div class="category">
+                <a style="text-decoration: none;" href="transports-and-city.html">
+                    <div class="category-icon red">🚗</div>
+                </a>
+                <h3>TRANSPORTS AND CITY</h3>
+            </div>
+
+            <div class="category">
+                <a style="text-decoration: none;" href="model-space.html">
+                    <div class="category-icon blue">🚀</div>
+                </a>
+                <h3>MODEL SPACE</h3>
+            </div>
+
+            <div class="category">
+                <a style="text-decoration: none;" href="lego-classic.html">
+                    <div class="category-icon yellow">🧱</div>
+                </a>
+                <h3>LEGO CLASSIC</h3>
+            </div>
+
+            <div class="category">
+                <a style="text-decoration: none;" href="lego-friends.html">
+                    <div class="category-icon green">🌳</div>
+                </a>
+                <h3>LEGO FRIENDS</h3>
+            </div>
+
+            <div class="category">
+                <a style="text-decoration: none;" href="lego-marvel.html">
+                    <div class="category-icon purple">🦸</div>
+                </a>
+                <h3>LEGO MARVEL</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="section-heading">
+            <div>
+                <p class="small-title">OUR COLLECTION</p>
+                <h2>POPULAR PRODUCTS</h2>
+            </div>
+            <a href="#">VIEW ALL →</a>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card" data-id="pop-1">
+                <div class="product-image">
+                    <span class="tag">BESTSELLER</span>
+                    <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=600&q=85"
+                        alt="Building bricks">
+                </div>
+                <p class="product-category">LEGO CLASSIC</p>
+                <h3>Creative Building Bricks</h3>
+                <p class="price">$39.99</p>
+                <button type="button" class="pop-add-btn">Thêm Vào Giỏ Hàng</button>
+            </div>
+
+            <div class="product-card" data-id="pop-2">
+                <div class="product-image">
+                    <span class="tag new">NEW</span>
+                    <img src="https://finebuy.co.in/wp-content/uploads/2025/08/Remove-background-project-34.png"
+                        alt="Toy building set">
+                </div>
+                <p class="product-category">TRANSPORT AND CITY</p>
+                <h3>City Adventure Set</h3>
+                <p class="price">$59.99</p>
+                <button type="button" class="pop-add-btn">Thêm Vào Giỏ Hàng</button>
+            </div>
+
+            <div class="product-card" data-id="pop-3">
+                <div class="product-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvIsA3_Ib6OWbi70N2qpW8HVO9HslKw8atUoqXZOPUqg&s=10"
+                        alt="Toy collection">
+                </div>
+                <p class="product-category">LEGO TECHNIC</p>
+                <h3>Super Racing Car</h3>
+                <p class="price">$89.99</p>
+                <button type="button" class="pop-add-btn">Thêm Vào Giỏ Hàng</button>
+            </div>
+
+            <div class="product-card" data-id="pop-4">
+                <div class="product-image">
+                    <span class="tag sale">SALE</span>
+                    <img src="https://saigonbrick.com.vn/wp-content/uploads/2024/08/76269-2-700x700.webp"
+                        alt="Colorful toys">
+                </div>
+                <p class="product-category">LEGO FRIENDS</p>
+                <h3>Friends Dream House</h3>
+                <p class="price">$49.99</p>
+                <button type="button" class="pop-add-btn">Thêm Vào Giỏ Hàng</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="promotion">
+        <div>
+            <p>MAKE EVERY DAY MORE FUN</p>
+            <h2>IMAGINATION<br>HAS NO LIMITS!</h2>
+            <button>EXPLORE COLLECTION →</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <img src="king.png" alt="King Of Toy Logo">
+        </div>
+        <p>BUILD YOUR WORLD. PLAY YOUR WAY.</p>
+        <p>© 2026 KING OF TOY STORE</p>
+    </footer>
+
+    <div id="cartOverlay" class="cart-overlay"></div>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Giỏ hàng">
+        <div class="cart-header">
+            <h3>GIỎ HÀNG CỦA BẠN</h3>
+            <button type="button" id="closeCartBtn" class="cart-close-btn">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Tổng cộng:</span>
+                <strong id="cartTotal">0đ</strong>
+            </div>
+            <button type="button" id="checkoutBtn" class="cart-checkout-btn">THANH TOÁN</button>
+            <button type="button" id="clearCartBtn" class="cart-clear-btn">Xóa toàn bộ
+            </button>
+        </div>
+    </aside>
+
+    <script src="LEG.JS"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>

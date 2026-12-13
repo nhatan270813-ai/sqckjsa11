@@ -1,0 +1,119 @@
+.auth-container {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+    padding: 50px 20px;
+}
+
+.auth-box {
+    background: #fff;
+    width: 100%;
+    max-width: 440px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #ffd500;
+}
+
+.auth-box h2 {
+    font-size: 24px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.auth-field {
+    margin-bottom: 16px;
+}
+
+.auth-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.auth-field input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.auth-field input:focus {
+    border-color: #008f86;
+}
+
+.auth-submit-btn {
+    width: 100%;
+    background: #e3000b;
+    color: #fff;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 800;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.auth-submit-btn:hover {
+    background: #b80009;
+    color: #fff;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #555;
+}
+
+.auth-switch a {
+    color: #008f86;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+.auth-notice {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    display: none;
+}
+
+.auth-notice.error {
+    display: block;
+    background: #ffe5e7;
+    color: #c8102e;
+    border: 1px solid #f5b5bc;
+}
+
+.auth-notice.success {
+    display: block;
+    background: #e3f9f5;
+    color: #006b64;
+    border: 1px solid #9be3dc;
+}
